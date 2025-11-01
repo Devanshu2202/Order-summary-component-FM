@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Summary Card</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-[#e0e8ff] flex items-center justify-center min-h-screen font-[Red_Hat_Display]">
+
+  <!-- Card -->
+  <div class="bg-white rounded-2xl shadow-lg overflow-hidden max-w-sm">
+    <!-- Image -->
+    <img src="./images/illustration-hero.svg" alt="hero" class="w-full">
+
+    <!-- Content -->
+    <div class="p-6 text-center">
+      <h1 class="text-[#1f2f56] font-extrabold text-2xl mb-3">Order Summary</h1>
+      <p class="text-gray-500 text-sm mb-6 px-2">
+        You can now listen to millions of songs, audiobooks, and podcasts on any device anywhere you like!
+      </p>
+
+      <!-- Plan Section -->
+      <div class="bg-[#f8f9fe] rounded-xl p-4 flex items-center justify-between mb-6">
+        <div class="flex items-center gap-4">
+          <img src="./images/icon-music.svg" alt="music icon">
+          <div class="text-left">
+            <h2 class="text-[#1f2f56] font-bold">Annual Plan</h2>
+            <p class="text-gray-500 text-sm">$59.99/year</p>
+          </div>
+        </div>
+        <a href="#" class="text-[#3829e0] font-bold text-sm hover:text-[#766cf1] transition">Change</a>
+      </div>
+
+      <!-- Buttons -->
+      <button class="w-full bg-[#3829e0] text-white py-3 rounded-xl font-bold shadow-md hover:bg-[#766cf1] transition mb-4">
+        Proceed to Payment
+      </button>
+
+      <button class="w-full text-gray-500 font-bold hover:text-[#1f2f56] transition">
+        Cancel Order
+      </button>
+    </div>
+  </div>
+
+</body>
+</html>
